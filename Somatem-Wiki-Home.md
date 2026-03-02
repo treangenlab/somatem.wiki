@@ -14,7 +14,7 @@
 
 Somatem is a nextflow pipeline purpose built for the processing of long-read genomic sequencing data. Somatem is built from nextflow with a modular design, enabling additions and updates to be added to the subworkflows without having to rewrite the whole pipeline. 
 
-Somatem currently has __4 major pipeline branches__:
+Somatem currently has __4 major subworkflows__:
 
 1. 16S taxonomic classification
 2. Metagenomic taxonomic classification
