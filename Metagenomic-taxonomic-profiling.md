@@ -1,4 +1,4 @@
-## Metagenomic taxonomic classification
+## Metagenomic taxonomic profiling with Somatem
 
 ### Overview
 This subworkflow is specifically designed for Long-Read metagenomic sequencing (such as Oxford Nanopore or PacBio). Unlike 16S taxonomic pipelines, this workflow leverages the multiple marker genes through the use of [Lemur](https://github.com/treangenlab/lemur) and [magnet](https://github.com/treangenlab/magnet) to provide finer taxonomic resolution, more often than not achieving species-level identification.
