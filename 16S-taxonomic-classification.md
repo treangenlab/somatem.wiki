@@ -20,10 +20,10 @@ Since this is all built on a nextflow subworkflow, you can activate the 16S taxo
 conda activate somatem
 
 # run the somatem 16S subworkflow using CLI args
-somatem taxonomic-profiling --data_type 16S -i assets/16S_pilot.csv -o /path/to/output_dir
+somatem 16S -i /path/to/your/16S_pilot.csv -o /path/to/output_dir
 
 # run the somatem 16S subworkflow using a params.yml file
-somatem taxonomic-profiling -param-file assets/16S_params.yaml -o /path/to/output_dir
+somatem 16S -param-file assets/16S_params.yaml -o /path/to/output_dir
 ```
 
 ### Inputs
