@@ -17,20 +17,20 @@ Since this is all built on a nextflow subworkflow, you can activate the 16S taxo
 
 ```
 # activate conda/micromamba env with nexftlow
-conda activate nextflow
+conda activate somatem
 
-# change dir to your local Somatem repo
-cd Somatem
+# run the somatem 16S subworkflow using CLI args
+somatem taxonomic-profiling --data_type 16S -i assets/16S_pilot.csv -o /path/to/output_dir
 
-# run the Somatem 16S subworkflow
-nextflow run . -param-file assets/16S_params.yaml
+# run the somatem 16S subworkflow using a params.yml file
+somatem taxonomic-profiling -param-file assets/16S_params.yaml -o /path/to/output_dir
 ```
 
 ### Inputs
 This should be individual samples without barcodes / adapters / primers. For ONT basecalling with [dorado](https://github.com/nanoporetech/dorado) should remove these by default and demultiplex for you when the `--kit-name` is applied.
 
 ### Outputs
-The outputs of the Somatem 16S taxonomic profiling subworkflow should be the emu relative abundance files for each sample as well as the interactive taxburst krona plots. 
+The outputs of the somatem 16S taxonomic profiling subworkflow should be the emu relative abundance files for each sample as well as the interactive taxburst krona plots. 
 
 ### Issues
 If you have any issues with the 16S taxonomic profiling subworkflow or have any enhancement requests, please open an issue in this github with the inclusion of 16S_wrkflw in the issue title and we'll do our best to get right back to you!
