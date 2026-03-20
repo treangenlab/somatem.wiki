@@ -17,13 +17,10 @@ Since this is all built on a nextflow subworkflow, you can activate the metageno
 
 ```
 # activate conda/micromamba env with nexftlow
-conda activate nextflow
-
-# change dir to your local Somatem repo
-cd Somatem
+conda activate somatem
 
 # run the Somatem metagenomic profiling subworkflow
-nextflow run . -param-file assets/meta_tax_params.yaml
+soamtem taxonomic-profiling -i /path/to/your/mgx_samplesheet.csv -o /path/to/output_dir
 ```
 
 ### Inputs
