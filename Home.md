@@ -12,7 +12,7 @@
 </p>
 
 
-Somatem is a nextflow pipeline purpose built for the processing of long-read genomic sequencing data. Somatem is built from nextflow with a modular design, enabling additions and updates to be added to the subworkflows without having to rewrite the whole pipeline. 
+Somatem is a nextflow pipeline purpose built for the processing of long-read genomic sequencing data. Somatem is built from nextflow with a modular design, enabling additions and updates to be added to the subworkflows without having to rewrite the whole pipeline. A brief overview is outlined in this [slide deck](https://github.com/user-attachments/files/26396416/somatem_.m3.presentation_Mar_2026.pdf)
 
 Somatem currently has __4 major subworkflows__:
 
